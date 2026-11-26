@@ -5,7 +5,7 @@
 
 [Professional Website](https://rogarzag.github.io/) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Tableau Public](https://public.tableau.com/app/profile/rodrigo.garza.garcia)
 
-This GitHub profile is the evidence layer of my professional work: selected Business Analysis and Data Analytics projects that show how I structure problems, document processes, analyze data, and translate findings into decision-oriented recommendations.
+This GitHub profile is the evidence layer of my professional work: selected projects across Business Analysis, Data Analytics, and applied strategic communication that show how I structure problems, document processes, analyze information, and translate findings into decision-oriented outputs.
 
 My background includes more than 10 years in public and international affairs, including over seven years in the **Office of the Chief of Staff to Mexico's Secretary of Foreign Affairs**, where I progressed from Advisor to Director and served as Acting Director General. My work covered strategic coordination, institutional reporting, stakeholder engagement, geopolitical and international analysis, legislative liaison, and national security-related coordination.
 
@@ -18,6 +18,7 @@ In November 2026, I earned micro1's **AI Interview Certification — Outstanding
 ## What this portfolio demonstrates
 
 - **Business Analysis:** requirements, process mapping, use cases, stakeholder analysis, and solution evaluation.
+- **Strategic & Corporate Communication:** stakeholder engagement, communication planning, corporate reporting, audience-focused messaging, and evaluation.
 - **Data Analysis:** SQL, Python, Excel, Google Sheets, Tableau, statistical testing, funnels, cohorts, and KPI analysis.
 - **Decision support:** translating findings into clear business takeaways, recommendations, and executive-ready outputs.
 - **Cross-functional perspective:** connecting analytical work with strategy, operations, stakeholder coordination, and institutional context.
@@ -55,6 +56,18 @@ Completed as part of IBM's Business Analyst Professional Certificate.
 **Tools:** Lucidchart · UML · Use Case Analysis · Requirements Documentation
 
 [Portfolio page](https://rogarzag.github.io/projects/news-channel-program/) · [GitHub repository](https://github.com/rogarzag/business-analysis-use-case-modeling) · [Project report (PDF)](https://github.com/rogarzag/business-analysis-use-case-modeling/blob/main/docs/News_Channel_Use_Cases_LinkedIn.pdf) · [Lucidchart diagram](https://lucid.app/lucidchart/7390e644-b2a4-4605-9f86-4769b1048ace/edit?viewport_loc=-1254%2C-430%2C3877%2C2181%2C0_0&invitationId=inv_35b30263-e9a3-411a-b19a-b6acc66fbd94) · [Use case diagram (PNG)](https://github.com/rogarzag/business-analysis-use-case-modeling/blob/main/diagrams/news-channel-use-case-original.png)
+
+## Strategic Communication & Stakeholder Engagement
+
+### Connecting Strategy, Communication & Stakeholder Engagement | Applied Framework
+
+Developed an adaptable framework connecting organizational direction with stakeholder-focused communication and coordinated corporate reporting. It draws on my experience coordinating institutional reports and applies Business Analysis methods to organize stakeholder information, contributor responsibilities, information validation, communication planning, and follow-up.
+
+**Key deliverables:** two complementary workflows — Corporate Reporting and Strategic Communication Planning & Delivery — supported by a Stakeholder Register, Reporting Product Matrix, and Integrated Communication & Reporting Plan. The instruments and processes can be adapted to each organization's structure, resources, and communication needs.
+
+**Tools & methods:** Stakeholder Analysis · Stakeholder Register · Corporate Communication · Communication Planning · Corporate Reporting · Process Modeling · Excel · Lucidchart
+
+[Portfolio page](https://rogarzag.github.io/projects/connecting-strategy-communication/) · [GitHub repository](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement) · [Executive overview (PDF)](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement/blob/main/docs/executive-overview.pdf) · [Applied toolkit (PDF)](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement/blob/main/docs/applied-toolkit.pdf) · [Corporate Reporting workflow](https://lucid.app/lucidchart/822e0efc-523b-44db-b98c-6123d90c833e/view) · [Strategic Communication workflow](https://lucid.app/lucidchart/e865e2e6-920d-4194-8d03-855ec8b85bbe/view)
 
 ## Data Analytics Projects
 

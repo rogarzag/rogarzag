@@ -1,7 +1,7 @@
 # Rodrigo Garza García
 
 **Public & International Affairs | Business Analyst**  
-*Strategic Analysis · Geopolitics · Stakeholder Engagement*
+*Strategic Analysis · Stakeholder Management · Strategic Communications*
 
 [Professional Website](https://rogarzag.github.io/) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Tableau Public](https://public.tableau.com/app/profile/rodrigo.garza.garcia)
 

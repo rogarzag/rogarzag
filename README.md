@@ -13,7 +13,7 @@ Earlier, I worked in international affairs for the Government of the State of Me
 
 I complement this experience with applied Business Analysis and Data Analytics capabilities through TripleTen's Data Analyst Bootcamp and IBM's Business Analyst Professional Certificate. My toolkit includes SQL, Python, Excel, Tableau, Jira, Confluence, and Lucidchart.
 
-In November 2026, I earned micro1's **AI Interview Certification — Outstanding Performance**, recognizing 12 skills across geopolitical risk, national security, international relations, data quality, process optimization, collaboration, and communication.
+In November 2026, I earned micro1's **AI Interview Certification — Outstanding Performance**. My micro1 profile currently lists **15 certified skills** covering intelligence analysis, geopolitical risk, national security, international relations, strategic reporting, data quality, process optimization, and cross-functional collaboration.
 
 ## What this portfolio demonstrates
 

@@ -1,7 +1,7 @@
 # Rodrigo Garza García
 
 **Public & International Affairs | Business Analyst**  
-*Strategic Analysis · Stakeholder Engagement · Strategic Communications*
+*Strategic Analysis · Stakeholder Engagement · Strategic Communication*
 
 [Professional Website](https://rogarzag.github.io/) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Tableau Public](https://public.tableau.com/app/profile/rodrigo.garza.garcia)
 
@@ -17,7 +17,7 @@ In November 2026, I earned micro1's **AI Interview Certification — Outstanding
 
 ## What this portfolio demonstrates
 
-- **Business Analysis:** requirements, process mapping, use cases, stakeholder analysis, and solution evaluation.
+- **Business Analysis:** requirements and traceability, stakeholder analysis, process mapping, use cases, communication planning, risk assessment, and solution evaluation.
 - **Strategic & Corporate Communication:** stakeholder engagement, communication planning, corporate reporting, audience-focused messaging, and evaluation.
 - **Data Analysis:** SQL, Python, Excel, Google Sheets, Tableau, statistical testing, funnels, cohorts, and KPI analysis.
 - **Decision support:** translating findings into clear business takeaways, recommendations, and executive-ready outputs.
@@ -36,6 +36,17 @@ Developed a business analysis case for a proposed peer-to-peer bicycle and e-bik
 **Tools & methods:** Business Analysis · Requirements Elicitation · Stakeholder Analysis · MoSCoW · Requirements Traceability · UML · ERD · Process Modeling · Lucidchart
 
 [Portfolio page](https://rogarzag.github.io/projects/mobi-e-rides/) · [GitHub repository](https://github.com/rogarzag/mobi-e-rides-business-analysis) · [Project report (PDF)](https://github.com/rogarzag/mobi-e-rides-business-analysis/blob/main/mobi-e-rides-business-analysis.pdf) · [Lucidchart diagrams](https://lucid.app/lucidchart/9dd2fabe-dfac-4658-9401-407912d10139/edit)
+
+### VitalNest Wellness | Website Relaunch & Project Planning
+
+Developed a Business Analysis planning case for the proposed relaunch of a health and wellness e-commerce website. The project connects stakeholder expectations, website requirements, project communications, and risk responses with business objectives.
+
+**Key deliverables:** a Stakeholder Register (6 roles), Requirements Traceability Matrix (8 requirements), Communications Plan (11 activities), and Risk Register (7 risks). The documents support a proposed relaunch; no website implementation or measured business results are claimed.
+
+**Tools & methods:** Excel · Stakeholder Analysis · Requirements Traceability · Acceptance Criteria · Communication Planning · Risk Assessment
+
+[Portfolio page](https://rogarzag.github.io/projects/vitalnest-wellness/) · [GitHub project files](https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness) · [Project overview (PDF)](https://rogarzag.github.io/projects/vitalnest-wellness/docs/00_VitalNest_Project_Overview.pdf) · [Professional reflection (PDF)](https://rogarzag.github.io/projects/vitalnest-wellness/docs/05_Professional_Reflection_Business_Analysis.pdf)
+
 
 ### QuickService Delivery | Order Management Process Mapping
 

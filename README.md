@@ -29,6 +29,8 @@ In November 2026, I earned micro1's **AI Interview Certification — Outstanding
 
 ### VitalNest Wellness | Project and Stakeholder Management
 
+*Latest project · December 2026*
+
 Applied project and stakeholder management methods to a Business Analysis planning case for the proposed relaunch of a health and wellness e-commerce website. The project connects stakeholder expectations, website requirements, project communications, and risk responses with business objectives.
 
 **Key deliverables:** a Stakeholder Register (6 roles), Requirements Traceability Matrix (8 requirements), Communications Plan (11 activities), and Risk Register (7 risks). The documents support a proposed relaunch; no website implementation or measured business results are claimed.

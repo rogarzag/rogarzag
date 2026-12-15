@@ -5,13 +5,13 @@
 
 [Professional Website](https://rogarzag.github.io/) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Tableau Public](https://public.tableau.com/app/profile/rodrigo.garza.garcia)
 
-I am an international relations professional with a Master's degree in Public Administration and 10 years of experience in public and international affairs, foreign policy, and strategic management.
+I am an international relations professional with a Master's degree in Public Administration and **10 years of experience** in public and international affairs, foreign policy, and strategic management.
 
-At Mexico’s Ministry of Foreign Affairs, I spent more than seven years in the Office of the Chief of Staff, progressing from Advisor to Director and serving as Acting Director General for six months. My work focused on strategic and institutional coordination, planning, performance oversight, and engagement with government stakeholders.
+At Mexico’s Ministry of Foreign Affairs, I spent **more than seven years in the Office of the Chief of Staff**, progressing from Advisor to Director and serving as **Acting Director General for six months**. My work focused on strategic and institutional coordination, planning, performance oversight, and engagement with government stakeholders.
 
 Earlier in my career, I contributed to the Ministry’s legislative and national security affairs, supported the State of Mexico’s international agenda, and completed an internship at Mexico’s Embassy in Brazil. I have complemented this experience with training in data analytics (TripleTen), business analysis (IBM), and corporate communication (SAGE), applying these capabilities through selected portfolio projects.
 
-In November 2026, I earned micro1's **AI Interview Certification — Outstanding Performance** and became a member of its **Certified Talent Pool**. My profile includes **15 certified skills** covering intelligence analysis, geopolitical risk, national security, international relations, strategic reporting, data quality, process optimization, and cross-functional collaboration.
+In November 2026, I earned micro1's AI Interview Certification — **Outstanding Performance** and became a member of its Certified Talent Pool, with **15 certified skills** covering intelligence analysis, geopolitical risk, national security, international relations, strategic reporting, data quality, process optimization, and cross-functional collaboration.
 
 ## Complementary capabilities demonstrated through this portfolio
 

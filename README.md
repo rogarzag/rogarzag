@@ -1,31 +1,41 @@
 # Rodrigo Garza García
 
-**Public & International Affairs | Business Analyst**  
-*Strategic Analysis · Stakeholder Engagement · Strategic Communication*
+**Public & International Affairs | Strategic Management**  
+*Stakeholder Engagement · Strategic Communication · Business Analysis · Data Analytics*
 
 [Professional Website](https://rogarzag.github.io/) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Tableau Public](https://public.tableau.com/app/profile/rodrigo.garza.garcia)
 
-This GitHub profile is the evidence layer of my professional work: selected projects across Business Analysis, Data Analytics, and applied strategic communication that show how I structure problems, document processes, analyze information, and translate findings into decision-oriented outputs.
+This GitHub profile is the evidence layer of my professional work. It presents selected projects that complement my background in public and international affairs and strategic management, demonstrating how I apply stakeholder engagement, strategic communication, business analysis, project management, and data analytics to structure complex problems, document processes, evaluate information, and support informed decisions.
 
-My background includes more than 10 years in public and international affairs, including over seven years in the **Office of the Chief of Staff to Mexico's Secretary of Foreign Affairs**, where I progressed from Advisor to Director and served as Acting Director General. My work covered strategic coordination, institutional reporting, stakeholder engagement, geopolitical and international analysis, legislative liaison, and national security-related coordination.
+My background includes 10 years in public and international affairs, including over seven years in the **Office of the Chief of Staff to Mexico's Secretary of Foreign Affairs**, where I progressed from Advisor to Director and served as Acting Director General. My work covered strategic coordination, institutional reporting, stakeholder engagement, geopolitical and international analysis, legislative liaison, and national security-related coordination.
 
 Earlier, I worked in international affairs for the Government of the State of Mexico and completed a professional internship in the **Local Government Liaison Area** of the Embassy of Mexico in Brazil. I hold a Bachelor's Degree in International Relations and a Master's Degree in Public Administration.
 
-I complement this experience with applied Business Analysis and Data Analytics capabilities through TripleTen's Data Analyst Bootcamp and IBM's Business Analyst Professional Certificate. My toolkit includes SQL, Python, Excel, Tableau, Jira, Confluence, and Lucidchart.
+I complement this experience with training in Business Analysis through IBM's Business Analyst Professional Certificate (in progress), data analytics through TripleTen's Data Analyst Bootcamp, and strategic communication through SAGE's *Corporate Communication: Theory and Practice*. My toolkit includes SQL, Python, Excel, Google Sheets, Tableau, Jira, Confluence, and Lucidchart.
 
-In November 2026, I earned micro1's **AI Interview Certification — Outstanding Performance**. My micro1 profile currently lists **15 certified skills** covering intelligence analysis, geopolitical risk, national security, international relations, strategic reporting, data quality, process optimization, and cross-functional collaboration.
+In November 2026, I earned micro1's **AI Interview Certification — Outstanding Performance** and became a member of its **Certified Talent Pool**. My profile includes **15 certified skills** covering intelligence analysis, geopolitical risk, national security, international relations, strategic reporting, data quality, process optimization, and cross-functional collaboration.
 
-## What this portfolio demonstrates
+## Complementary capabilities demonstrated through this portfolio
 
-- **Business Analysis:** requirements and traceability, stakeholder analysis, process mapping, use cases, communication planning, risk assessment, and solution evaluation.
-- **Strategic & Corporate Communication:** stakeholder engagement, communication planning, corporate reporting, audience-focused messaging, and evaluation.
-- **Data Analysis:** SQL, Python, Excel, Google Sheets, Tableau, statistical testing, funnels, cohorts, and KPI analysis.
+- **Stakeholder Engagement & Strategic Communication:** stakeholder analysis, communication planning, corporate reporting, audience-focused messaging, and coordinated information workflows.
+- **Business Analysis & Project Management:** requirements elicitation, prioritization and traceability, process mapping, use cases, project planning, communication and risk assessment, and solution evaluation.
+- **Data Analytics:** SQL, Python, Excel, Google Sheets, Tableau, statistical testing, funnels, cohorts, data quality, and KPI analysis.
 - **Decision support:** translating findings into clear business takeaways, recommendations, and executive-ready outputs.
-- **Cross-functional perspective:** connecting analytical work with strategy, operations, stakeholder coordination, and institutional context.
 
-**Tools:** SQL · Python · Excel · Google Sheets · Tableau · Jira · Confluence · Lucidchart
+**Tools — Data Analytics:** SQL · Python · Excel · Google Sheets · Tableau  
+**Tools — Business Analysis & Project Management:** Jira · Confluence · Lucidchart
 
-## Business Analysis Projects
+## Selected Projects
+
+### Connecting Strategy, Communication & Stakeholder Engagement | Applied Framework
+
+Developed an adaptable framework connecting organizational direction with stakeholder-focused communication and coordinated corporate reporting. It draws on my experience coordinating institutional reports and applies Business Analysis methods to organize stakeholder information, contributor responsibilities, information validation, communication planning, and follow-up.
+
+**Key deliverables:** two complementary workflows — Corporate Reporting and Strategic Communication Planning & Delivery — supported by a Stakeholder Register, Reporting Product Matrix, and Integrated Communication & Reporting Plan. The instruments and processes can be adapted to each organization's structure, resources, and communication needs.
+
+**Tools & methods:** Stakeholder Analysis · Stakeholder Register · Corporate Communication · Communication Planning · Corporate Reporting · Process Modeling · Excel · Lucidchart
+
+[Portfolio page](https://rogarzag.github.io/projects/connecting-strategy-communication/) · [GitHub repository](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement) · [Executive overview (PDF)](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement/blob/main/docs/executive-overview.pdf) · [Applied toolkit (PDF)](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement/blob/main/docs/applied-toolkit.pdf) · [Corporate Reporting workflow](https://lucid.app/lucidchart/822e0efc-523b-44db-b98c-6123d90c833e/view) · [Strategic Communication workflow](https://lucid.app/lucidchart/e865e2e6-920d-4194-8d03-855ec8b85bbe/view)
 
 ### VitalNest Wellness | Project and Stakeholder Management
 
@@ -49,6 +59,17 @@ Developed a business analysis case for a proposed peer-to-peer bicycle and e-bik
 
 [Portfolio page](https://rogarzag.github.io/projects/mobi-e-rides/) · [GitHub repository](https://github.com/rogarzag/mobi-e-rides-business-analysis) · [Project report (PDF)](https://github.com/rogarzag/mobi-e-rides-business-analysis/blob/main/mobi-e-rides-business-analysis.pdf) · [Lucidchart diagrams](https://lucid.app/lucidchart/9dd2fabe-dfac-4658-9401-407912d10139/edit)
 
+### RappiPlus | Business Performance Analysis
+
+Analyzed sales, profitability, conversion, retention, and a checkout A/B test using Python, SQL, statistical testing, and Tableau. Extreme-quantity records accounted for **81.45% of reported revenue**, so raw and adjusted views were assessed separately. The checkout experiment showed **no statistically significant improvement** (p = 0.4161).
+
+**Business takeaway:** retain the existing checkout version, investigate friction between checkout and payment, and validate material data-quality issues before using results to support commercial changes.
+
+**Tools:** Python · SQL · Tableau · Statistical testing
+
+[Portfolio page](https://rogarzag.github.io/projects/rappiplus/) · [GitHub repository](https://github.com/rogarzag/rappiplus-business-performance-analysis) · [Tableau dashboard](https://public.tableau.com/views/RappiPlusBusinessPerformanceDashboard/RappiPlusBusinessPerformanceStory?:language=es-ES&:display_count=n&:origin=viz_share_link) · [Analysis notebook](https://github.com/rogarzag/rappiplus-business-performance-analysis/blob/main/RappiPlus_Business_Performance_Portfolio.ipynb)
+
+## Additional Business Analysis & Project Management Projects
 
 ### QuickService Delivery | Order Management Process Mapping
 
@@ -70,31 +91,7 @@ Completed as part of IBM's Business Analyst Professional Certificate.
 
 [Portfolio page](https://rogarzag.github.io/projects/news-channel-program/) · [GitHub repository](https://github.com/rogarzag/business-analysis-use-case-modeling) · [Project report (PDF)](https://github.com/rogarzag/business-analysis-use-case-modeling/blob/main/docs/News_Channel_Use_Cases_LinkedIn.pdf) · [Lucidchart diagram](https://lucid.app/lucidchart/7390e644-b2a4-4605-9f86-4769b1048ace/edit?viewport_loc=-1254%2C-430%2C3877%2C2181%2C0_0&invitationId=inv_35b30263-e9a3-411a-b19a-b6acc66fbd94) · [Use case diagram (PNG)](https://github.com/rogarzag/business-analysis-use-case-modeling/blob/main/diagrams/news-channel-use-case-original.png)
 
-## Strategic Communication & Stakeholder Engagement
-
-### Connecting Strategy, Communication & Stakeholder Engagement | Applied Framework
-
-Developed an adaptable framework connecting organizational direction with stakeholder-focused communication and coordinated corporate reporting. It draws on my experience coordinating institutional reports and applies Business Analysis methods to organize stakeholder information, contributor responsibilities, information validation, communication planning, and follow-up.
-
-**Key deliverables:** two complementary workflows — Corporate Reporting and Strategic Communication Planning & Delivery — supported by a Stakeholder Register, Reporting Product Matrix, and Integrated Communication & Reporting Plan. The instruments and processes can be adapted to each organization's structure, resources, and communication needs.
-
-**Tools & methods:** Stakeholder Analysis · Stakeholder Register · Corporate Communication · Communication Planning · Corporate Reporting · Process Modeling · Excel · Lucidchart
-
-[Portfolio page](https://rogarzag.github.io/projects/connecting-strategy-communication/) · [GitHub repository](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement) · [Executive overview (PDF)](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement/blob/main/docs/executive-overview.pdf) · [Applied toolkit (PDF)](https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement/blob/main/docs/applied-toolkit.pdf) · [Corporate Reporting workflow](https://lucid.app/lucidchart/822e0efc-523b-44db-b98c-6123d90c833e/view) · [Strategic Communication workflow](https://lucid.app/lucidchart/e865e2e6-920d-4194-8d03-855ec8b85bbe/view)
-
-## Data Analytics Projects
-
-Selected projects showing how I connect business questions, data analysis, and practical recommendations.
-
-### RappiPlus | Business Performance Analysis
-
-Analyzed sales, profitability, conversion, retention, and a checkout A/B test using Python, SQL, statistical testing, and Tableau. Extreme-quantity records accounted for **81.45% of reported revenue**, so raw and adjusted views were assessed separately. The checkout experiment showed **no statistically significant improvement** (p = 0.4161).
-
-**Business takeaway:** retain the existing checkout version, investigate friction between checkout and payment, and validate material data-quality issues before using results to support commercial changes.
-
-**Tools:** Python · SQL · Tableau · Statistical testing
-
-[Portfolio page](https://rogarzag.github.io/projects/rappiplus/) · [GitHub repository](https://github.com/rogarzag/rappiplus-business-performance-analysis) · [Tableau dashboard](https://public.tableau.com/views/RappiPlusBusinessPerformanceDashboard/RappiPlusBusinessPerformanceStory?:language=es-ES&:display_count=n&:origin=viz_share_link) · [Analysis notebook](https://github.com/rogarzag/rappiplus-business-performance-analysis/blob/main/RappiPlus_Business_Performance_Portfolio.ipynb)
+## Additional Data Analytics Projects
 
 ### Andes Capital | Real Estate Analysis
 
@@ -115,8 +112,6 @@ Compared 2024–2025 sales through an interactive Tableau dashboard. Revenue dec
 **Tools:** Tableau · KPI analysis · Dashboard design · Business communication
 
 [Portfolio page](https://rogarzag.github.io/projects/andes-retail/) · [GitHub repository](https://github.com/rogarzag/andes-retail-commercial-performance) · [Tableau dashboard](https://public.tableau.com/app/profile/rodrigo.garza.garc.a/viz/Andes_Retail_Commercial_Performance_2024_2025/Dashboard-Overview) · [Analysis notebook](https://github.com/rogarzag/andes-retail-commercial-performance/blob/main/andes_retail_commercial_performance_portfolio.ipynb)
-
-## Additional projects
 
 ### A/B Landing Page Experiment | Conversion Analysis
 
@@ -158,8 +153,6 @@ Analyzed 2024 traffic and economic data from 15 Latin American cities.
 
 [View project repository](https://github.com/rogarzag/latam-traffic-economic-analysis)
 
----
-
 ### MercadoLibre | Funnel & Retention Analysis
 
 Used SQL to assess the conversion funnel and D7, D14, D21, and D28 retention across ten Latin American countries. The largest funnel loss was a **65.89-percentage-point drop** from product selection (76.90%) to add-to-cart (11.01%). In the January 1–6 cohort, retention declined from **86.2% at D7 to 56.2% at D14**.
@@ -169,8 +162,6 @@ Used SQL to assess the conversion funnel and D7, D14, D21, and D28 retention acr
 **Skills:** SQL, CTEs, funnel analysis, cohort analysis, retention analysis and data validation.
 
 [Portfolio page](https://rogarzag.github.io/projects/mercadolibre/) · [GitHub repository](https://github.com/rogarzag/mercadolibre-funnel-retention-analysis) · [Google Sheets analysis](https://docs.google.com/spreadsheets/d/1j0Ln3y3g58qErGPMvOTCVIhawGD_T5hNhAE8IP0xCd0/edit?usp=drive_link)
-
----
 
 ### Financial Performance | SQL Analysis
 
@@ -184,8 +175,6 @@ Compared revenue, costs, gross profit, margins and marketing ROI across six coun
 
 [View project repository](https://github.com/rogarzag/financial-performance-sql-analysis) · [View analysis in Google Sheets](https://docs.google.com/spreadsheets/d/1zbW1QQRTN6DHKjlaQLtbhdRJkuep0zOcQLt1rfbU6tQ/edit?usp=drive_link)
 
----
-
 ### Walmart Sales | Executive Summary
 
 Analyzed Walmart’s 2012 weekly sales using sales per square meter and department share.
@@ -197,8 +186,6 @@ Analyzed Walmart’s 2012 weekly sales using sales per square meter and departme
 **Skills:** Google Sheets, data integration, pivot tables, KPI development, dashboards and business analysis.
 
 [View project repository](https://github.com/rogarzag/walmart-sales-space-performance) · [View analysis in Google Sheets](https://docs.google.com/spreadsheets/d/15P8TlKwUUgREb7f8LxmbPWThjBbRs80QfFafzBWDNqs/edit?usp=drive_link)
-
----
 
 ### Sales Data Cleaning | Google Sheets Analysis
 

@@ -5,13 +5,11 @@
 
 [Professional Website](https://rogarzag.github.io/) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Tableau Public](https://public.tableau.com/app/profile/rodrigo.garza.garcia)
 
-This GitHub profile is the evidence layer of my professional work. It presents selected projects that complement my background in public and international affairs and strategic management, demonstrating how I apply stakeholder engagement, strategic communication, business analysis, project management, and data analytics to structure complex problems, document processes, evaluate information, and support informed decisions.
+I am an international relations professional with a Master's degree in Public Administration and 10 years of experience in public and international affairs, foreign policy, and strategic management.
 
-My background includes 10 years in public and international affairs, including over seven years in the **Office of the Chief of Staff to Mexico's Secretary of Foreign Affairs**, where I progressed from Advisor to Director and served as Acting Director General. My work covered strategic coordination, institutional reporting, stakeholder engagement, geopolitical and international analysis, legislative liaison, and national security-related coordination.
+At Mexico’s Ministry of Foreign Affairs, I spent more than seven years in the Office of the Chief of Staff, progressing from Advisor to Director and serving as Acting Director General for six months. My work focused on strategic and institutional coordination, planning, performance oversight, and engagement with government stakeholders.
 
-Earlier, I worked in international affairs for the Government of the State of Mexico and completed a professional internship in the **Local Government Liaison Area** of the Embassy of Mexico in Brazil. I hold a Bachelor's Degree in International Relations and a Master's Degree in Public Administration.
-
-I complement this experience with training in Business Analysis through IBM's Business Analyst Professional Certificate (in progress), data analytics through TripleTen's Data Analyst Bootcamp, and strategic communication through SAGE's *Corporate Communication: Theory and Practice*. My toolkit includes SQL, Python, Excel, Google Sheets, Tableau, Jira, Confluence, and Lucidchart.
+Earlier in my career, I contributed to the Ministry’s legislative and national security affairs, supported the State of Mexico’s international agenda, and completed an internship at Mexico’s Embassy in Brazil. I have complemented this experience with training in data analytics (TripleTen), business analysis (IBM), and corporate communication (SAGE), applying these capabilities through selected portfolio projects.
 
 In November 2026, I earned micro1's **AI Interview Certification — Outstanding Performance** and became a member of its **Certified Talent Pool**. My profile includes **15 certified skills** covering intelligence analysis, geopolitical risk, national security, international relations, strategic reporting, data quality, process optimization, and cross-functional collaboration.
 

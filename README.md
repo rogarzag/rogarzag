@@ -35,7 +35,7 @@ Developed an independent framework that combines public policy, international af
 
 **Methods:** Market Feasibility · Stakeholder Engagement · Strategic Communication · Requirements Traceability · Multi-Criteria Decision Analysis (MCDA)
 
-[Project page](https://rogarzag.github.io/projects/public-affairs-market-entry/) · [Executive slides (PDF)](https://rogarzag.github.io/projects/public-affairs-market-entry/docs/public-affairs-market-entry.pdf) · [GitHub project files](https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/public-affairs-market-entry)
+[Professional website: project page](https://rogarzag.github.io/projects/public-affairs-market-entry/) · [Executive slides (PDF)](https://rogarzag.github.io/projects/public-affairs-market-entry/docs/public-affairs-market-entry.pdf) · [GitHub repository](https://github.com/rogarzag/public-international-affairs-market-entry)
 
 ### Connecting Strategy, Communication & Stakeholder Engagement | Applied Framework
 

@@ -25,6 +25,18 @@ In November 2026, I earned micro1's AI Interview Certification — **Outstanding
 
 ## Selected Projects
 
+### Public & International Affairs for Market Entry | Strategic Framework
+
+*Latest project · December 2026*
+
+Developed an independent framework that combines public policy, international affairs, institutional coordination, and applied business analysis. It separates market feasibility from the choice of entry model, shows how to address barriers through stakeholder engagement and strategic communication, and compares serving from the home market, working with a local partner, and establishing a local operation.
+
+**Key deliverables:** a Preliminary Market Feasibility Assessment; a Stakeholder Engagement Plan, Strategic Communication Plan, and Requirements Traceability Matrix; and a Market Entry Decision Brief supported by a Risk Register. The framework does not represent a completed market assessment or client engagement.
+
+**Methods:** Market Feasibility · Stakeholder Engagement · Strategic Communication · Requirements Traceability · Multi-Criteria Decision Analysis (MCDA)
+
+[Project page](https://rogarzag.github.io/projects/public-affairs-market-entry/) · [Executive slides (PDF)](https://rogarzag.github.io/projects/public-affairs-market-entry/docs/public-affairs-market-entry.pdf) · [GitHub project files](https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/public-affairs-market-entry)
+
 ### Connecting Strategy, Communication & Stakeholder Engagement | Applied Framework
 
 Developed an adaptable framework connecting organizational direction with stakeholder-focused communication and coordinated corporate reporting. It draws on my experience coordinating institutional reports and applies Business Analysis methods to organize stakeholder information, contributor responsibilities, information validation, communication planning, and follow-up.
@@ -37,7 +49,7 @@ Developed an adaptable framework connecting organizational direction with stakeh
 
 ### VitalNest Wellness | Project and Stakeholder Management
 
-*Latest project · December 2026*
+*December 2026*
 
 Applied project and stakeholder management methods to a Business Analysis planning case for the proposed relaunch of a health and wellness e-commerce website. The project connects stakeholder expectations, website requirements, project communications, and risk responses with business objectives.
 

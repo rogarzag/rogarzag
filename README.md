@@ -33,9 +33,9 @@ Developed an independent framework that combines public policy, international af
 
 **Key deliverables:** a Preliminary Market Feasibility Assessment; a Stakeholder Engagement Plan, Strategic Communication Plan, and Requirements Traceability Matrix; and a Market Entry Decision Brief supported by a Risk Register. The framework does not represent a completed market assessment or client engagement.
 
-**Methods:** Market Feasibility · Stakeholder Engagement · Strategic Communication · Requirements Traceability · Multi-Criteria Decision Analysis (MCDA)
+**Tools & methods:** Market Feasibility · Stakeholder Engagement · Strategic Communication · Requirements Traceability · Multi-Criteria Decision Analysis (MCDA)
 
-[Professional website: project page](https://rogarzag.github.io/projects/public-affairs-market-entry/) · [Executive slides (PDF)](https://rogarzag.github.io/projects/public-affairs-market-entry/docs/public-affairs-market-entry.pdf) · [GitHub repository](https://github.com/rogarzag/public-international-affairs-market-entry)
+[Portfolio page](https://rogarzag.github.io/projects/public-affairs-market-entry/) · [GitHub repository](https://github.com/rogarzag/public-international-affairs-market-entry) · [Executive overview (PDF)](https://github.com/rogarzag/public-international-affairs-market-entry/blob/main/docs/executive-overview.pdf) · [Decision brief template](https://github.com/rogarzag/public-international-affairs-market-entry/blob/main/templates/market-entry-decision-brief.md)
 
 ### Connecting Strategy, Communication & Stakeholder Engagement | Applied Framework
 

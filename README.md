@@ -1,6 +1,6 @@
 # Rodrigo Garza García
 
-**Public, Government & International Affairs | Strategic Management**  
+**Public & International Affairs · Strategic Management**  
 *Strategic Planning · Stakeholder Engagement · Business Analysis*
 
 [Professional Website](https://rogarzag.github.io/) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Tableau Public](https://public.tableau.com/app/profile/rodrigo.garza.garcia)
@@ -15,7 +15,7 @@ In November 2026, I earned micro1's AI Interview Certification — **Outstanding
 
 ## Capabilities demonstrated through this portfolio
 
-- **Public, Government & International Affairs:** public policy, government and legislative relations, strategic planning, institutional coordination, and executive reporting.
+- **Public & International Affairs:** public policy, government and legislative relations, strategic planning, institutional coordination, and executive reporting.
 - **Stakeholder Engagement & Strategic Communication:** stakeholder analysis, communication planning, corporate reporting, audience-focused messaging, and coordinated information workflows.
 - **Business Analysis & Project Management:** requirements elicitation, prioritization and traceability, process mapping, use cases, project planning, communication and risk assessment, and solution evaluation.
 - **Data Analytics:** SQL, Python, Excel, Google Sheets, Tableau, statistical testing, funnels, cohorts, data quality, and KPI analysis.

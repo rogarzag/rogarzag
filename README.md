@@ -26,9 +26,21 @@ In November 2026, I earned micro1's AI Interview Certification — **Outstanding
 
 ## Selected Projects
 
+### HealthFirst Care | Hospital Operations and Patient Experience
+
+*IBM Business Analysis Capstone · December 2026*
+
+Patients at a simulated multispecialty hospital reported an average wait of **41.54 minutes**. I analyzed appointment records, patient feedback and resource use to identify where to test changes. I recommended a pilot in one department to measure delays from arrival to consultation before changing staffing levels.
+
+**Key deliverables** include 12 prioritized requirements, a stakeholder engagement plan, 16 diagrams covering four workflows, an operations dashboard and mitigation plans for the five highest-priority risks.
+
+**Tools & methods** · Excel · Looker Studio · BPMN · Swimlanes · MoSCoW · Risk Assessment
+
+[Portfolio page](https://rogarzag.github.io/projects/healthfirst-care/) · [GitHub project files](https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/healthfirst-care#readme) · [Executive presentation (PDF)](https://rogarzag.github.io/projects/healthfirst-care/HealthFirst_Care.pdf) · [Workflow diagrams (PDF)](https://rogarzag.github.io/projects/healthfirst-care/HealthFirst_Care_Workflows.pdf)
+
 ### Public & International Affairs for Market Entry | Strategic Framework
 
-*Latest project · December 2026*
+*December 2026*
 
 Developed an independent framework that combines public policy, international affairs, institutional coordination, and applied business analysis. It separates market feasibility from the choice of entry model, shows how to address barriers through stakeholder engagement and strategic communication, and compares serving from the home market, working with a local partner, and establishing a local operation.
 
